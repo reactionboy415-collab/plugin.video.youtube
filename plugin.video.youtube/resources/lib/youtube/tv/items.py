@@ -15,7 +15,8 @@ NOW_PLAYING = 'now_playing'  # the rail's first entry while one of the add-on's 
 # Guide entries by id, then by words in their icon type -> rail icon.
 ICON_BY_ID = {'search': 'search', 'shorts': 'shorts', 'FEwhat_to_watch': 'home', 'FEtopics': 'home',
               'FEsubscriptions': 'subscriptions', 'FElibrary': 'library', 'FEmy_youtube': 'library',
-              'FEhistory': 'history', icons.SUBSCRIBED_CHANNELS: 'subscriptions',
+              'FEhistory': 'history', 'FEmy_videos': 'library', 'FEuploads': 'library',
+              icons.SUBSCRIBED_CHANNELS: 'subscriptions',
               icons.LOCAL_SUBSCRIPTIONS: 'subscriptions', icons.ALL_SUBSCRIPTIONS: 'subscriptions',
               icons.FAVOURITES: 'library'}
 ICON_BY_TYPE = (('WHAT_TO_WATCH', 'home'), ('HOME', 'home'), ('SUBSCRIPTION', 'subscriptions'),
@@ -23,7 +24,7 @@ ICON_BY_TYPE = (('WHAT_TO_WATCH', 'home'), ('HOME', 'home'), ('SUBSCRIPTION', 's
                 ('BROADCAST', 'podcasts'), ('PODCAST', 'podcasts'), ('GAMING', 'gaming'), ('NEWS', 'news'),
                 ('CLAPPERBOARD', 'movies'), ('MOVIE', 'movies'), ('LIVE', 'live'), ('TROPHY', 'sports'),
                 ('SPORT', 'sports'), ('SEARCH', 'search'), ('SHORTS', 'shorts'), ('ACCOUNT', 'account'),
-                ('SETTINGS', 'settings'))
+                ('SETTINGS', 'settings'), ('VIDEOS', 'library'))
 
 
 def short_count(value):
